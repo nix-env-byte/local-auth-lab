@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-auth-lab"
+version = "0.1.0"
+description = "Loopback-only authentication security learning lab"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+dependencies = [
+  "requests>=2.31,<3",
+  "beautifulsoup4>=4.12,<5",
+]
+
+[project.scripts]
+local-auth-lab = "brute:main"
+local-auth-portal = "demo_portal:main"
+
+[tool.setuptools]
+py-modules = ["brute", "demo_portal"]
